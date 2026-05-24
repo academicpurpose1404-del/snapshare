@@ -1,0 +1,7 @@
+﻿node_modules/
+dist/
+.env
+server/service-account.json
+service-account.json
+server/
+client/
